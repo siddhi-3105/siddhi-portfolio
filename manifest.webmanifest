@@ -1,0 +1,10 @@
+{
+  "name": "Siddhi Kshirsagar | Cybersecurity Portfolio",
+  "short_name": "Siddhi Kshirsagar | Cybersecurity Portfolio",
+  "description": "Cybersecurity portfolio of Siddhi Kshirsagar: network security, VAPT, SOC fundamentals.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8F0",
+  "theme_color": "#FFF8F0",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
